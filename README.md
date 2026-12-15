@@ -1,17 +1,28 @@
-# Análise de Vendas - Olist 
-Os dados utilizados estão distribuídos em 8 tabelas, para melhor organização.
+# Análise de Vendas — E-commerce Brasileiro (Olist)
 
-Contém desde o status do pedido, preço, pagamento e desempenho do frete até a localização do cliente, atributos do produto e, por fim, avaliações escritas por clientes.
+Análise em SQL do dataset público Brazilian E-Commerce Public Dataset by Olist (Kaggle): cerca de 100 mil pedidos de 2016 a 2018 em marketplaces brasileiros.
 
-Este conjunto de dados foi generosamente cedido pela Olist, a maior loja de departamentos do marketplace brasileiro.
+## Principais resultados
 
-Dados: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+- **96.478 pedidos entregues**, receita de itens de **R$ 13,6 milhões** e ticket médio de **R$ 137,75** por pedido.
+- Categoria líder: **beleza_saude**, com R$ 1,26 milhão em 9.670 itens. Em volume de itens, cama_mesa_banho lidera com 11.115.
+- **São Paulo concentra R$ 5,07 milhões** de receita (40.501 pedidos), seguido por RJ (R$ 1,76 milhão) e MG (R$ 1,55 milhão).
+- Cartão de crédito domina os pagamentos: R$ 12,54 milhões em 76.795 transações, média de 3,5 parcelas. Boleto soma R$ 2,87 milhões.
+- Entrega média de **12,6 dias**, com **8,1% dos pedidos atrasados** em relação à estimativa. Nota média de avaliação: **4,09 de 5**.
 
-Modelo lógico do banco de dados:
-![image](https://github.com/user-attachments/assets/90e302d6-807c-4002-8ca7-8822f2d564e8)
+![Receita mensal](results/receita_mensal.png)
 
-# Ferramentas
-Para a execução dessa análise, foram utilizadas as ferramentas:
+![Top 10 categorias por receita](results/top_categorias.png)
 
-SQL: As consultas foram estruturadas através do SGBD PostgreSQL.
-Tableau: O dashboard do projeto, com a necessidade da criação de algumas funções para a construção das visualizações.
+## Estrutura
+
+- `sql/consultas.sql` — consultas de receita mensal, categorias, UF, pagamentos e entregas.
+- `results/` — gráficos gerados a partir das consultas.
+
+## Dados e reprodução
+
+Dataset: Brazilian E-Commerce Public Dataset by Olist, disponível no Kaggle. Baixe os CSVs, carregue as tabelas orders, order_items, customers, products, payments e reviews em PostgreSQL ou SQLite e execute as consultas de `sql/consultas.sql`.
+
+## Tecnologias
+
+SQL, PostgreSQL, Tableau, Git/GitHub.
