@@ -10,6 +10,8 @@ Análise em SQL do dataset público Brazilian E-Commerce Public Dataset by Olist
 - Cartão de crédito domina os pagamentos: R$ 12,54 milhões em 76.795 transações, média de 3,5 parcelas. Boleto soma R$ 2,87 milhões.
 - Entrega média de **12,6 dias**, com **8,1% dos pedidos atrasados** em relação à estimativa. Nota média de avaliação: **4,09 de 5**.
 
+![Dashboard de vendas](results/dashboard.png)
+
 ![Receita mensal](results/receita_mensal.png)
 
 ![Top 10 categorias por receita](results/top_categorias.png)
@@ -25,4 +27,4 @@ Dataset: Brazilian E-Commerce Public Dataset by Olist, disponível no Kaggle. Ba
 
 ## Tecnologias
 
-SQL, PostgreSQL, Tableau, Git/GitHub.
+SQL, PostgreSQL, Python, Git/GitHub.
